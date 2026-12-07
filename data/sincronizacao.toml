@@ -1,0 +1,52 @@
+# Configuração da sincronização com os catálogos digitais.
+# intervalo_dias: frequência da atualização automática (ao abrir o sistema).
+# requisicoes_por_segundo: limite por fonte; mantenha baixo para respeitar os sites.
+# lote_renovacao: itens já conhecidos revisitados a cada execução incremental
+#   (os novos são sempre coletados). Em ~8 execuções semanais a base inteira é revisada.
+# minimo_relativo: rejeita a importação se o volume cair abaixo desta fração do anterior.
+# categorias: categorias de veículo atendidas pela oficina (linha leve). Retire a linha para coletar todas.
+#   Aplicações de categorias fora da lista deixam de ser coletadas e ficam marcadas como ausentes (não são apagadas).
+
+[geral]
+automatica = true
+
+[fontes.wega]
+habilitada = true
+intervalo_dias = 7
+requisicoes_por_segundo = 1.0
+lote_renovacao = 800
+lote_produtos = 400
+# O detalhe de produto da Wega leva ~9 s para responder; especificações e códigos OEM ainda não
+# aparecem na interface (a equivalência Tecfil vem também da própria Tecfil). Limite por execução:
+max_produtos_por_execucao = 150
+# Medidas dos filtros (altura, rosca, diâmetro): a oficina usa só as referências, então não são coletadas.
+especificacoes = false
+categorias = ["Passeio", "SUVs / Pick-Ups / Jipes", "Utilitários / VUCs"]  # Strada, Saveiro, Fiorino, Kombi, vans
+
+[fontes.tecfil]
+habilitada = true
+intervalo_dias = 7
+requisicoes_por_segundo = 1.0
+lote_renovacao = 400
+
+[fontes.dyna]
+habilitada = true
+intervalo_dias = 7
+requisicoes_por_segundo = 1.0
+categorias = ["Automóveis"]  # sem Caminhões, Máquinas e Ônibus
+minimo_relativo = 0.5
+
+[fontes.dyna_pdf]
+habilitada = true
+intervalo_dias = 30
+requisicoes_por_segundo = 1.0
+minimo_relativo = 0.5
+categorias = ["Linha leve"]  # sem a linha pesada
+# url = ""  # opcional: fixa um PDF específico em vez do mais recente publicado
+
+[fontes.bosch]
+habilitada = true
+intervalo_dias = 7
+requisicoes_por_segundo = 1.0
+categorias = ["Automóveis"]  # sem Caminhões
+minimo_relativo = 0.5

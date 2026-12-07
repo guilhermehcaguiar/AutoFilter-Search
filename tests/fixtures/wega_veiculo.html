@@ -1,0 +1,283 @@
+="siteTotal">
+    <div class="meioSiteTotal">
+
+    <!-- Primeira tabela: Dados Técnicos - Exibe os dados do GET -->
+    <p style="font-weight: bold; color: #000; text-align: center; font-size: 24px;">APLICAÇÕES</p>
+
+    <ul class="titulo_veiculo">
+        <li>Montadora</li>
+        <li>Linha</li>
+        <li>Modelo</li>
+        <li>Descr. do Modelo</li>
+        <li>Motor</li>
+        <li>Ano</li>
+    </ul>
+
+    <ul class="conteudo_veiculo">
+        <li>Volkswagen</li>
+        <li>Leve</li>
+        <li><a href="https://www.wegamotors.com/busca-veiculo/?CodModelo=A88660&ano=16 -- 22&motor=1.6 - Total Flex - 8V - 104 cv&linha=Leve&categoria=Passeio&descmodelo=(Comfortline / Connect / Highline / MSI / Trendline) - AT. / MT.&montadora=Volkswagen&nome_modelo=Gol&countrie=br">Gol</a></li>
+        <li>(Comfortline / Connect / Highline / MSI / Trendline) - AT. / MT.</li>
+        <li>1.6 - Total Flex - 8V - 104 cv</li>
+        <li>16 -- 22</li>
+    </ul>
+
+    <!-- Segunda tabela: Produtos - Itera sobre os resultados da API -->
+    <p style="font-weight: bold; color: #000; text-align: center; font-size: 24px;">PRODUTOS</p>
+
+    <ul class="titulo_veiculo2 flex someMobile">
+        <li>Categoria</li>
+        <li>Código Wega</li>
+        <li>Ano</li>
+    </ul>
+
+                        <ul class="titulo_veiculo2 some espacamento">
+        <li>Categoria</li>
+        <li>Código Wega</li>
+        <li>Ano</li>
+    </ul>
+
+            <ul class="conteudo_veiculo2 espacamento">
+                <li>FILTRO DO AR</li> <!-- Categoria constante -->
+                <li><a href="https://www.wegamotors.com/produto/?cod=FAP-7007&countrie=br">FAP-7007</a></li> <!-- Código vindo da API -->
+                <li>16 -- 22</li> <!-- Ano vindo da API -->
+            </ul>
+                    <ul class="titulo_veiculo2 some espacamento">
+        <li>Categoria</li>
+        <li>Código Wega</li>
+        <li>Ano</li>
+    </ul>
+
+            <ul class="conteudo_veiculo2 espacamento">
+                <li>FILTRO DO OLEO</li> <!-- Categoria constante -->
+                <li><a href="https://www.wegamotors.com/produto/?cod=WO-545&countrie=br">WO-545</a></li> <!-- Código vindo da API -->
+                <li>16 -- 22</li> <!-- Ano vindo da API -->
+            </ul>
+                    <ul class="titulo_veiculo2 some espacamento">
+        <li>Categoria</li>
+        <li>Código Wega</li>
+        <li>Ano</li>
+    </ul>
+
+            <ul class="conteudo_veiculo2 espacamento">
+                <li>FILTRO DO COMBUSTIVEL</li> <!-- Categoria constante -->
+                <li><a href="https://www.wegamotors.com/produto/?cod=FCI-1630&countrie=br">FCI-1630</a></li> <!-- Código vindo da API -->
+                <li>16 -- 22</li> <!-- Ano vindo da API -->
+            </ul>
+                    <ul class="titulo_veiculo2 some espacamento">
+        <li>Categoria</li>
+        <li>Código Wega</li>
+        <li>Ano</li>
+    </ul>
+
+            <ul class="conteudo_veiculo2 espacamento">
+                <li>FILTRO DE CABINE</li> <!-- Categoria constante -->
+                <li><a href="https://www.wegamotors.com/produto/?cod=AKX-35163&countrie=br">AKX-35163</a></li> <!-- Código vindo da API -->
+                <li>16 -- 22</li> <!-- Ano vindo da API -->
+            </ul>
+                    <ul class="titulo_veiculo2 some espacamento">
+        <li>Categoria</li>
+        <li>Código Wega</li>
+        <li>Ano</li>
+    </ul>
+
+            <ul class="conteudo_veiculo2 espacamento">
+                <li>FILTRO DE CABINE</li> <!-- Categoria constante -->
+                <li><a href="https://www.wegamotors.com/produto/?cod=AKX-35163/C&countrie=br">AKX-35163/C</a></li> <!-- Código vindo da API -->
+                <li>16 -- 22</li> <!-- Ano vindo da API -->
+            </ul>
+                    <ul class="titulo_veiculo2 some espacamento">
+        <li>Categoria</li>
+        <li>Código Wega</li>
+        <li>Ano</li>
+    </ul>
+
+            <ul class="conteudo_veiculo2 espacamento">
+                <li>KIT TROCA COMPLETA</li> <!-- Categoria constante -->
+                <li><a href="https://www.wegamotors.com/produto/?cod=WKL-305&countrie=br">WKL-305</a></li> <!-- Código vindo da API -->
+                <li>16 -- 22</li> <!-- Ano vindo da API -->
+            </ul>
+            
+    <style>
+       .siteTotal a {
+  color: #fe0000 !important;
+}
+
+        .siteTotal {
+            float: left;
+            width: 100%;
+        }
+
+        .meioSiteTotal {
+    width: 100%;
+    margin: auto;
+}
+
+        ul {
+            padding: 0;
+        }
+
+        ul li {
+            list-style: none;
+            text-align: center;
+        }
+
+        .some {
+            display: none;
+        }
+
+        
+
+        .someMobile {
+            display: flex;
+        }
+
+        .titulo_veiculo {
+           display: flex;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .titulo_veiculo li, .titulo_veiculo2 li {
+            background-color: #ec1c2c;
+            margin: 2px;
+            padding: 10px 6px;
+            color: #fff;
+            font-size: 12px;
+            display: flex;
+        flex: 1 1;
+        justify-content: center;
+        padding: 10px;
+        align-items: center;
+        }
+
+        .conteudo_veiculo, .conteudo_veiculo2 {
+            display: flex;
+        }
+
+        .conteudo_veiculo li, .conteudo_veiculo2 li {
+            background-color: #f3f4f4;
+            margin: 2px;
+            padding: 6px;
+            font-size: 13px;
+            color: #000;
+            display: flex;
+        flex: 1 1;
+        justify-content: center;
+        padding: 10px;
+        align-items: center;
+        }
+
+        .titulo_veiculo2 li {
+            width: 100%;
+        }
+
+        .conteudo_veiculo2 li {
+            width: 100%;
+        }
+
+        @media (max-width: 600px) {
+
+            .espacamento {
+                margin-top: 14px;
+            }
+            .someMobile {
+            display: none !important;
+        }
+
+        .some {
+            display: flex;
+        }
+            ul.titulo_veiculo {
+                width: 50%;
+                float: left;
+                display: block;
+            }
+
+            ul.titulo_veiculo2 {
+                display: block;
+                width: 50%;
+                float: left;
+            }
+
+            .conteudo_veiculo {
+                float: left;
+                width: 50%;
+                display: block;
+            }
+
+            .conteudo_veiculo2 {
+                float: left;
+                width: 50%;
+                display: block;
+            }
+
+            ul.titulo_veiculo li, ul.titulo_veiculo2 li, ul.conteudo_veiculo li, ul.conteudo_veiculo2 li {
+                width: 100%;
+                min-height: 46px;
+                margin: 2px;
+                font-size: 12px;
+            }
+        }
+    </style>
+
+</div>
+</div>
+
+    <input type="hidden" value="PT" name="lang" id="lang">
+    <input type="hidden" value="" name="search_hidden" id="search_hidden">
+    <input type="hidden" value="Passeio" name="categoria_hidden" id="categoria_hidden">
+<input type="hidden" value="Volkswagen" name="montadora_hidden" id="montadora_hidden">
+<input type="hidden" value="" name="modelo_hidden" id="modelo_hidden">
+<input type="hidden" value="" name="descricao_modelo_hidden" id="descricao_modelo_hidden">
+<input type="hidden" value="1.6 - Total Flex - 8V - 104 cv" name="motor_hidden" id="motor_hidden">
+<input type="hidden" value="16 -- 22" name="ano_hidden" id="ano_hidden">
+<input type="hidden" value="Selecione" name="selecione_hidden" id="selecione_hidden">
+
+    <input type="hidden" value="br" name="countrie" id="countrie">
+    </div>
+						</div>
+				</div>
+				</div>
+				</div>
+				</div>
+				<footer data-elementor-type="footer" data-elementor-id="38" class="elementor elementor-38 elementor-location-footer" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-131b0ae e-flex e-con-boxed e-con e-parent" data-id="131b0ae" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-6f38e2b e-con-full e-flex e-con e-child" data-id="6f38e2b" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-fd65ed5 elementor-widget elementor-widget-image" data-id="fd65ed5" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img width="596" height="229" src="https://www.wegamotors.com/wp-content/uploads/2023/01/wega-logo-branco.webp" class="attachment-full size-full wp-image-5809" alt="" srcset="https://www.wegamotors.com/wp-content/uploads/2023/01/wega-logo-branco.webp 596w, https://www.wegamotors.com/wp-content/uploads/2023/01/wega-logo-branco-300x115.webp 300w" sizes="(max-width: 596px) 100vw, 596px" />															</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-ce73096 e-con-full e-flex e-con e-child" data-id="ce73096" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-44a3794 elementor-icon-list--layout-inline elementor-mobile-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="44a3794" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+							<ul class="elementor-icon-list-items elementor-inline-items">
+							<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="/cdn-cgi/l/email-protection#196a787a596e7c7e7874766d766b6a377a7674377b6b">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="far fa-envelope"></i>						</span>
+										<span class="elementor-icon-list-text"><span class="__cf_email__" data-cfemail="4635272506312321272b29322934356825292b682434">[email&#160;protected]</span></span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="tel:+5508007421000">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fas fa-phone-alt"></i>						</span>
+										<span class="elementor-icon-list-text">0800 742 1000</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://api.whatsapp.com/send?phone=551122196801&#038;text=Ol%C3%A1,%20pode%20me%20ajudar?">
+
+												<span class="elementor-icon-list-icon">
+							<i aria-hidden="true" class="fab fa-whatsapp"></i>						</span>
+										<span class="elementor-icon-list-text">(11) 2219-6801</span>
+											</a>
+									</li>
+						</ul>

@@ -9,6 +9,14 @@ if not exist ".venv\Scripts\python.exe" (
     if errorlevel 1 goto erro
 )
 
+".venv\Scripts\python.exe" -c "import sys; sys.exit(sys.version_info < (3, 11))"
+if errorlevel 1 (
+    echo [ERRO] O sistema precisa do Python 3.11 ou mais recente.
+    echo Instale pelo site python.org, apague a pasta .venv e abra este arquivo de novo.
+    pause
+    exit /b 1
+)
+
 ".venv\Scripts\python.exe" -c "import streamlit, pandas" >nul 2>&1
 if errorlevel 1 goto instalar
 ".venv\Scripts\python.exe" -m pip check >nul 2>&1

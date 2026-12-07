@@ -1,0 +1,422 @@
+      LINHA LEVE:
+      AUTOMÓVEIS E UTILITÁRIOS
+                                                                                        SLIM BLADE                        HÍBRIDA
+                            ANO        SISTEMA DE                         MOTORISTA &                                                                   ENGATE
+                                                    CONVENCIONAL    DX                  MOTORISTA    PASSAGEIRO   MOTORISTA    PASSAGEIRO   TRASEIRA
+                        INÍCIO - FIM    CONEXÃO                           PASSAGEIRO                                                                   TRASEIRA
+
+Audi
+Q8 sem esguicho         20 / -           TL5             -          -         -          S460         S450            -              -         -          -
+R8
+Q7                      10
+                        15 / -17         SL1
+                                         TL5             -          -         -       S460 S450
+                                                                                    S470    S453                      -              -         -          -
+RS2 Avant               94 / 96            G             -          -         -             -            -            -              -       053         D1
+RS4 Avant               00 / 01            G             -          -         -             -            -            -              -       055        DL3
+RS4 Avant               12 / -           TL5             -          -         -          S460         S450            -              -         -          -
+RS5                     10 / -           TL5             -          -         -          S460         S450            -              -         -          -
+RS6                     13 / -           TL5             -          -         -          S465         S453            -              -         -          -
+RS6 Avant               02 / 04            -             -          -         -             -            -         H622             H620       -          -
+S3                      99 / 03            G           340         DX21       -             -            -            -              -         -          -
+S3                      08 / 14          TL2             -          -         -          S460         S445            -              -         -          -
+S4                      91 / 94            G           362          -         -             -            -            -              -         -          -
+S4                      97 / 99            G           178         DX20       -             -            -            -              -         -          -
+S6                      94 / 97            G           362          -         -             -            -            -              -         -          -
+S6                      12 / 16          TL5             -          -         -          S465         S453            -              -         -          -
+S7                      12 / 16          TL5             -          -         -          S465         S453            -              -         -          -
+S8                      96 / 02            G           362          -         -             -            -            -              -         -          -
+TT / TT Roadster        98 / 03            G           178         DX20       -          S521         S521            -              -         -          -
+TT / TT Roadster        03 / 06          SL1             -          -         -          S453         S453            -              -         -          -
+TT / TT Roadster        06 / 14          TL2             -          -         -          S453         S453            -              -         -          -
+
+BMW
+i3                      16 / -             -             -          -         -             -            -            -              -       205          1
+M Roadster              99 / 03            G           178         DX20       -             -            -            -              -         -          -
+M2 (F22)                14 / 20          TL2             -          -         -          S453         S445            -              -         -          -
+M3 (E36)                94 / 98            G           178         DX20       -             -            -            -              -         -          -
+M3 (E46)                00 / 06            G             -         DX23       -             -            -            -              -         -          -
+M5 (E28)                85 / 88            G           056         DX18       -             -            -            -              -         -          -
+M5 (F10)                14 / 17          TL2             -          -         -          S465         S445            -              -         -          -
+M6 Coupè (F13)          12 / -           TL2             -          -         -          S465         S440            -              -         -          -
+Série 1 modelo antigo   04 / 11          TL2             -          -         -          S450         S450            -              -       205          8
+Série 1 modelo novo     12 / 19          TL2             -          -          -         S453         S445            -              -       205          8
+Série 2 (F45)           16 / -           TL2             -          -         -          S465         S445            -              -         -          -
+Série 3 (E36)           90 / 98            G           178         DX20       -             -            -            -              -         -          -
+Série 3 (E90)           10 / 12          TL2             -          -         -          S460         S445            -              -         -          -
+Série 3 (F30)           13 / 18          TL2             -          -         -          S460         S445            -              -         -          -
+Série 3 Cabrio (E36)    93 / 99            G           178         DX20       -             -            -            -              -         -          -
+Série 3 Cabrio (E90)    10 / 12          TL2             -          -         -          S460         S445            -              -         -          -
+Série 3 Compact (E36)   94 / 96            G           178         DX20       -             -            -            -              -       055        DL3
+Série 3 Compact (E36)   96 / 00            G           178         DX20       -             -            -            -              -       055        DL3
+Série 3 Coupè (E36)     92 / 99            G           178         DX20       -             -            -            -              -         -          -
+Série 3 Coupè (E92)     10 / 12          TL2             -          -         -          S460         S445            -              -         -          -
+Série 3 Touring (E36)   95 / 99            G           178         DX20       -             -            -            -              -         -          -
+                                                                                                                                                              5
+       LINHA LEVE:
+       AUTOMÓVEIS E UTILITÁRIOS
+                                                                                                   SLIM BLADE                        HÍBRIDA
+                                       ANO        SISTEMA DE                         MOTORISTA &                                                                    ENGATE
+                                                               CONVENCIONAL    DX                  MOTORISTA    PASSAGEIRO   MOTORISTA    PASSAGEIRO    TRASEIRA
+                                   INÍCIO - FIM    CONEXÃO                           PASSAGEIRO                                                                    TRASEIRA
+
+Ford
+Fiesta II palhetas convencionais    05 / 11           G           323         DX23    S504          S521         S518            -             -       205/R12        2
+Fiesta II palhetas Slim Blade       11 / 14         TL2             -          -      S403          S453         S440            -             -       205/R12        2
+New Fiesta Hatch                    10 / 19         TL1             -          -      S401          S465         S440            -             -         204          2
+New Fiesta Sedan                    10 / 19         TL1             -          -      S401          S465         S440            -             -           -          -
+Fiesta Sedan I modelo antigo 01 / 04                  G           180         DX19       -          S519         S519            -             -           -          -
+Fiesta Sedan II                     02 / 04           G           368          -         -             -            -            -             -           -          -
+Fiesta Sedan II palhetas convenc. 05 / 11             G           323         DX23    S504          S521         S518            -             -           -          -
+Fiesta Sedan II palhetas Slim Blade 11 / 14         TL2             -          -      S403          S453         S440            -             -           -          -
+Focus Hatch I                       00 / 10           G           340         DX21       -          S522         S519            -             -         046        DL3
+Focus Hatch II                      08 / 13         SL1             -          -         -          S465         S440            -             -         205          2
+Focus Hatch III modelo novo 14 / 19                 TL1             -          -         -          S470         S470            -             -         206          2
+Focus Sedan I                       00 / 10           G           340         DX21       -          S522         S519            -             -           -          -
+Focus Sedan II                      08 / 13         SL1             -          -         -          S465         S440            -             -           -          -
+Focus Sedan III modelo novo 14 / 19                 TL1             -          -         -          S470         S470            -             -           -          -
+Fusion modelo antigo                06 / 12           G           368          -         -          S524         S519            -             -           -          -
+Fusion II modelo novo               13 / 19         TL2             -          -         -          S470         S465            -             -           -          -
+Galaxie/Landau/LTD                  67 / 83           B           130         DX16       -             -            -            -             -           -          -
+Hobby                               93 / 96           G           055          -         -             -            -            -             -         097          C
+Jeep Willys                         59 / 83           B           105          -         -             -            -            -             -           -          -
+Ka                                  97 / 01           G           015          -         -          S519         S516            -             -       053/15E S / Dyna
+Ka                                  02 / 08           G           015          -         -          S519         S516            -             -         12E       Dyna
+Ka II                               08 / 10           G           015          -         -          S519         S516            -             -         12E       Dyna
+Ka II                               10 / 13         DTL             -          -       SD1             -            -            -             -         12E       Dyna
+Ka III modelo novo                  14 / 21         DTL             -          -       SD4             -            -            -             -         10E       Dyna
+Ka Sedan modelo novo                14 / 21         DTL             -          -       SD4             -            -            -             -           -          -
+Maverick                           73 / 79            B           130         DX16       -             -            -            -             -           -          -
+Mondeo SW                          93 / 00            G             -          -         -             -            -            -             -         046        DL3
+Mustang                            94 / 04            G             -          -         -             -            -            -             -           -          -
+Mustang                       18 / 20                 -             -          -         -          S453         S450            -             -           -          -
+Mustang Mach 1                21 / -                  -             -          -         -          S453         S450            -             -           -          -
+Mustang Mach-E                23 / -                  -             -          -         -          S460         S450            -             -           -          -
+Pampa                         82 / 97                 B           130         DX16       -             -            -            -             -           -          -
+Ranger modelo antigo          93 / 12                 G           056         DX18    S501          S518         S518            -             -           -          -
+Ranger palhetas convencionais 13 / 16                 G           316          -      S509          S524         S516            -             -           -          -
+Ranger palhetas Slim Blade    17 / 22               TL1             -          -      S402          S460         S440            -             -           -          -
+Ranger palhetas Slim Blade    23 / -                TL5             -          -      S402          S460         S440            -             -           -          -
+Royale                        92 / 96                 G           056         DX18       -             -            -            -             -           -          -
+Série F (F100/600/1000) 71 / 92                       B           125         DX15       -             -            -            -             -           -          -
+Série F (F1000/4000)          92 / 98                 G           056         DX18       -             -            -            -             -           -          -
+Série F (F250/350)            98 / 12                 G           362          -         -          S522         S522            -             -           -          -
+Taurus                        92 / 96                 G           178         DX20       -             -            -            -             -           -          -
+                                                                                                                                                                      12
+       LINHA LEVE:
+       AUTOMÓVEIS E UTILITÁRIOS
+                                                                                                SLIM BLADE                        HÍBRIDA
+                                    ANO        SISTEMA DE                         MOTORISTA &                                                                    ENGATE
+                                                            CONVENCIONAL    DX                  MOTORISTA    PASSAGEIRO   MOTORISTA    PASSAGEIRO    TRASEIRA
+                                INÍCIO - FIM    CONEXÃO                           PASSAGEIRO                                                                    TRASEIRA
+
+GM/Chevrolet
+Tracker modelo antigo           00 / 09            G           180         DX19       -             -            -            -              -          -          -
+Tracker modelo antigo           14 / 20          TL1             -          -         -          S465         S435            -              -          -          -
+Tracker modelo novo             21 / -           TL1             -          -         -          S460         S440            -              -          -          -
+Traffic/Space Van               94 / 98            G           178         DX20       -             -            -            -              -          -          -
+Trailblazer                     13 / 18          DTL             -          -       SD5             -            -            -              -          -          -
+Trailblazer                     19 / -           TL1             -          -         -          S453         S445            -              -        205          2
+Vectra modelo antigo            93 / 05            G           180         DX19       -             -            -            -              -          -          -
+Vectra palhetas convencionais   06 / 08            G           323         DX23    S508          S522         S518            -              -          -          -
+Vectra palhetas Slim Blade      08 / 11          SL1             -          -         -          S453         S445            -              -          -          -
+Vectra GT/GT-X                  07 / 12          SL1             -          -         -          S453         S445            -              -      205/R12        2
+Veraneio                        64 / 88            B           125         DX15       -             -            -            -              -          -          -
+Veraneio                        89 / 95            G             -         DX16       -             -            -            -              -        046        DL3
+Zafira                          00 / 12            G           324          -         -          S524         S524            -              -      R16/053      -/X
+
+Gurgel
+BR800                           89 / 91            B           125         DX15       -             -            -            -              -          -          -
+Carajás X15                     86 / 91            B           125         DX15       -             -            -            -              -          -          -
+G15                             82 / 86            B           055          -         -             -            -            -              -          -          -
+Motomachine                     91 / 95            B           046          -         -             -            -            -              -          -          -
+Supermini                       92 / 95            B           125         DX15       -             -            -            -              -          -          -
+X12                             81 / 91            B           125         DX15       -             -            -            -              -          -          -
+Xef                             82 / 86            B           055          -         -             -            -            -              -          -          -
+
+Honda
+Accord                          89 / 92            G           340         DX21       -             -            -            -              -          -          -
+Accord                          93 / 02            G             -         DX23       -             -            -            -              -          -          -
+Accord                          03 / 08            G           368          -         -             -            -            -              -          -          -
+Accord                          13 / 17            G             -          -         -             -            -         H626             H618        -          -
+City                            09 / 14          TL1             -          -         -          S460         S435            -              -          -          -
+City palhetas convencionais     15 / 17            G           325          -         -          S526         S514            -              -          -          -
+City palhetas Slim Blade        18 / 21          TL1             -          -         -          S460         S435            -              -          -          -
+New City                        22 / -             G             -          -         -          S524         S514         H624             H614        -          -
+New City Hatch                  22 / -             G             -          -         -          S524         S514         H624             H614 205/R12           2
+Civic                           91 / 00            G           317          -         -             -            -            -              -          -          -
+Civic                           01 / 06            G           340         DX21    S504          S521         S519            -              -          -          -
+Civic                           07 / 11          TL1             -          -      S404          S465         S460            -              -          -          -
+Civic                           12 / 16            G             -          -         -          S526         S522         H626             H622        -          -
+Civic modelo novo               17 / 22          TL1             -          -         -          S460         S440            -              -          -          -
+CR-V                            95 / 01            G           180         DX19       -             -            -            -              -        046        DL3
+CR-V                            08 / 12            -             -          -         -             -            -            -              -        206          8
+CR-V                            14 / 16            G           326          -         -          S526         S516            -              -          -          -
+CR-V                            18 / 21            G           326          -         -          S526         S516            -              -        205          8
+Fit                             03 / 08            G           316          -      S509          S524         S516            -              -        R14          -
+                                                                                                                                                                   15
+      LINHA LEVE:
+      AUTOMÓVEIS E UTILITÁRIOS
+                                                                                                  SLIM BLADE                        HÍBRIDA
+                                      ANO        SISTEMA DE                         MOTORISTA &                                                                   ENGATE
+                                                              CONVENCIONAL    DX                  MOTORISTA    PASSAGEIRO   MOTORISTA    PASSAGEIRO   TRASEIRA
+                                  INÍCIO - FIM    CONEXÃO                           PASSAGEIRO                                                                   TRASEIRA
+
+Toyota
+RAV4 II                           00 / 05            G           368          -         -             -            -            -              -         -          -
+RAV4 III                          06 / 12            G           316          -         -             -            -            -              -         -          -
+RAV modelo novo                   14 / -             G           316          -         -          S524         S516         H624             H616     204          7
+Yaris/Sedan                       18 / -             G             -          -         -          S524         S514            -              -       206          7
+
+Troller
+T4                                04 / 13            G           046          -         -             -            -            -              -         -          -
+
+Volkswagen
+Amarok palhetas convencionais     10 / 12            G           324          -         -             -            -            -              -         -          -
+Amarok palhetas Slim Blade        13 / -           TL5             -          -         -          S460         S460            -              -         -          -
+Apollo                            90 / 92            G           055          -         -             -            -            -              -         -          -
+Bora                              98 / 11            G           340         DX21       -             -            -            -              -         -          -
+Brasilia braço tipo baioneta      73 / 82            B           055          -         -             -            -            -              -         -          -
+Brasilia braço tipo gancho        75 / 77            G           056         DX18       -             -            -            -              -         -          -
+Caravelle/Eurovan                 98 / 03            G             -          -         -             -            -            -              -       053         D1
+CrossFox mondelo antigo           04 / 09            G           315          -      S506          S522         S515            -              -       12E       Dyna
+CrossFox palhetas convencionais   10 / 12            G           315          -      S506          S522         S515            -              -       10E       Dyna
+CrossFox palhetas Slim Blade      12 / 17          TL3             -          -       SD8             -            -            -              -       10E       Dyna
+Eos                               08 / 11          TL1             -          -         -          S460         S445            -              -         -          -
+Fox mondelo antigo                03 / 09            G           315          -      S506          S522         S515            -              -       12E       Dyna
+Fox palhetas convencionais        10 / 12            G           315          -      S506          S522         S515            -              -       10E       Dyna
+Fox palhetas Slim Blade           12 / 22          TL3             -          -       SD8             -            -            -              -       10E       Dyna
+Fusca braço tipo baioneta         93 / 96            B           105          -         -             -            -            -              -         -          -
+Fusca braço tipo baioneta         76 / 86            B           105          -         -             -            -            -              -         -          -
+Fusca braço tipo gancho           76 / 86            G           105          -         -             -            -            -              -         -          -
+Fusca mondelo novo                13 / 17          TL5             -          -         -          S453         S453            -              -         -          -
+Gol I/1000                        80 / 96            B           130         DX16       -             -            -            -              -       055        DL3
+Gol II                            95 / 99            G           178         DX20       -             -            -            -              -       053         D1
+Gol II Special                    98 / 01            G           178         DX20    S503          S520         S520            -              -       053         D1
+Gol II Special                    01 / 05            G           340         DX21    S504          S521         S519            -              -       053         D1
+Gol III                           99 / 05            G           340         DX21    S504          S521         S519            -              -       16E       Dyna
+Gol IV                            05 / 08            G           340         DX21    S504          S521         S519            -              -       14E       Dyna
+Gol IV                            09 / 13            G           340         DX21    S504          S521         S519            -              -       14E       Dyna
+Gol V                             08 / 12            G           314          -      S506          S522         S516            -              -       10E       Dyna
+Gol VI palhetas Slim Blade        13 / 22          TL3             -          -       SD7             -            -            -              -       10E       Dyna
+Gol VI palhetas convencionais     15 / 22            G           314          -      S506          S522         S516            -              -       10E       Dyna
+Golf III                          93 / 98            G           340         DX21       -             -            -            -              -       046        DL3
+Golf IV                           99 / 06            G           340         DX21    S504          S521         S519            -              -       046        DL3
+Golf IV                           07 / 08            G           340         DX21    S504          S521         S519            -              -       12E       Dyna
+Golf IV                           08 / 14          SL1             -          -         -          S453         S445            -              -       12E       Dyna
+Golf VII                          14 / 18          TL5             -          -         -          S465         S445            -              -         -          -
+
+                                                                                                                                                                    28
+Linha de
+PRODUTOS
+                                 CÓDIGO   APLICAÇÃO    MILÍMETROS    POLEGADAS   EMBALAGEM                          PRINCIPAIS APLICAÇÕES
+
+
+
+                                 S501        D          450           18”         Par        GM Celta, Corsa, Prisma antigo, Ford Ranger
+
+                                 S502        D        500/450       20”/18”       Par        GM Astra, Corsa novo, Montana antigo, Renault Clio
+
+                                 S503        D          500           20”         Par        Renault Logan, Sandero, Duster, VW Gol Special, Parati etc
+
+                                 S504        D        530/450       21”/18”       Par        VW Gol, Parati, Saveiro III e IV, Ford Ecosport
+
+                                 S506        D        550/380       22”/15”       Par        VW Gol, Saveiro V, Voyage novo, CrossFox, Fox
+
+                                 S508        D        550/450       22”/18”       Par        Fiat Palio, Siena, Strada, Doblo, Stilo, GM Vectra
+
+
+
+
+SLIM - GANCHO
+                                 S509        D        600/400       24”/16”       Par        Honda Fit antigo, Fiat Uno, Fiorino novos, Hyundai HB20 etc
+
+                                 S514        D          350           14”        Peça        Nissan Livina, March, Versa etc
+
+                                 S515        D          380           15”        Peça        Fiat Idea, VW Fox, CrossFox etc
+
+                                 S516        D          400           16”        Peça        VW Gol V, Saveiro V, Voyage, Nissan Tiida etc
+
+                                 S518        D          450           18”        Peça        Fiat Palio, GM Agile, Corsa, Cruze etc
+
+                                 S519        D          475           19”        Peça        Ford KA, Fiesta I, VW Gol, GM Spin, Toyota Hillux
+
+                                 S520        D          500           20”        Peça        Renault Logan, Sandero, VW Gol II etc
+
+                                 S521        D          530           21”        Peça        GM Agile, VW Gol, Parati, Saveiro III, IV etc
+
+                                 S522        D          550           22”        Peça        VW Gol, CrossFox, Gol V e Voyage
+
+                                 S524        D          600           24”        Peça        Fiat Idea, Mobi, Toro, Hyundai Azera, i30
+
+                                 S526        D          650           26”        Peça        Peugeot 206, 207, Toyota Corolla, Etios, Honda Civic etc
+
+                                 S528        D          700           28”        Peça        Kia Cerato, Peugeot 307, Toyota Corolla
+
+
+                                 S401        D        650/380       26”/15”       Par        Fiat Punto, Ford New Fiesta, GM Omega, Peugeot 208
+
+
+
+
+SLIM - TL2, SL1, TL7 E TL1/TL5
+                                 S402        D        600/380       24”/15”       Par        Citroën C3, Fiat Fastback, Cronos, Idea, Uno, Ford Ranger etc
+
+                                 S403        D        530/400       21”/16”       Par        Ford Fiesta II, Fiesta Sedan II
+
+                                 S404        D        650/600       26”/24”       Par        Honda Civic, MB Sprinter etc
+
+                                 S405        D        530/500       21”/20”       Par        Renault Logan, Sandero
+
+                                 S435        D          350           14”        Peça        Citroën C3, Fiat 500, GM Tracker, Honda City, Hyundai HB20
+
+                                 S440        D          400           16”        Peça        Fiat Fastback, Fiorino, Palio, Ford Focus, Honda Civic etc
+
+                                 S445        D          450           18”        Peça        Fiat Bravo, Kia Sportage, Renault Symbol, VW Passat etc
+
+                                 S450        D          500           20”        Peça        Hyundai Veracruz, BMW Serie 1, Renault Sandero
+
+                                 S453        D          530           21”        Peça        Ford Bronco, Fiesta II, GM Vectra, VW Polo etc
+
+                                 S460        D          600           24”        Peça        Citroën C3, Fiat Fastback, Fiorino, Idea, Palio etc
+
+                                 S465        D          650           26”        Peça        Fiat Linea, Punto, Ford New Fiesta, Focus, Peugeot 207 etc
+
+                                 S470        D          700           28”        Peça        Citroën C4, C5, Ford Fusion, GM Cruze, Peugeot 307, 407 etc
+
+                                 S475        D          750           30”        Peça        C4 Gran Picasso, C4 Lounge, C4 Picasso, DS4, Peugeot 308 etc
+
+
+                                 SD1         D        475/430       19”/17”       Par        Original Ford Ka
+
+                                 SD2         D        600/380       24”/15”       Par        Original Fiat Idea
+
+                                 SD3         D        530/450       21”/18”       Par        Original GM Agile, Montana
+
+                                 SD4         D        550/400       22”/16”       Par        Original Ford EcoSport II, Novo Ka e Ka+
+
+
+
+
+SLIM - SD
+                                 SD5         D        550/450       22”/18”       Par        Original GM S10, Trailblazer
+
+                                 SD6         D        600/350       24”/14”       Par        Original GM Onix, Prisma
+
+                                 SD7         D        550/400       22”/16”       Par        Original VW Gol VI, Voyage, Saveiro V, VI
+
+                                 SD8         D        550/380       22”/15”       Par        Original VW Fox, SpaceFox, CrossFox
+
+                                 SD9         D        600/400       24”/16”       Par        Original VW UP!
+
+                                 SD10        D        650/450       26”/18”       Par        Original VW Polo, Virtus, Nivus, Taos, VW Tera
+
+                                 SD11        D        630/450       25”/18”       Par        Original VW T-Cross
+
+                                                                                                                                                             37
+Linha de
+PRODUTOS
+               CÓDIGO   APLICAÇÃO   MILÍMETROS    POLEGADAS   EMBALAGEM                          PRINCIPAIS APLICAÇÕES
+
+
+
+               015         D        475/425      19”/17”       Par        Ford Ka
+
+               017         D        580/450      23”/18”       Par        Fiat Palio, Siena, Strada (antigos), Brava, Marea etc
+
+               056         D         450           18”         Par        GM Corsa, Ipanema, Kadett, Monza, Ford Royalle etc
+
+               105         D         260          10,5”        Par        VW Fusca, Toyota Bandeirante etc
+
+               125         D         380           15”         Par        Fiat 147, Oggi, Fiorino, GM Opala, VW Gol, Parati etc
+
+               130         D         400           16”         Par        Ford Corcel, Del Rey, Pampa, GM Chevette, VW Gol etc
+
+               175         D         475           19”        Peça        Fiat Elba, Fiorino, Uno, Premio
+
+
+
+
+CONVENCIONAL
+               178         D         500           20”         Par        GM Blazer, S10, VW Gol, Parati, Saveiro II, Santana etc
+
+               180         D         475           19”         Par        GM Vectra, Calibra, Mitsubishi Pajero etc
+
+               314         D        550/400      22”/16”       Par        VW Gol, Voyage, Kia Picanto, Jac J13
+
+               315         D        580/380      22”/15”       Par        VW Fox, Crossfox, Spacefox
+
+               316         D        600/400      24”/16”       Par        Fiat Idea, Renault Scenic, Megane Scenic, Honda Fit etc
+
+               317         D        500/450      20”/18”       Par        GM Astra, Corsa Novo, Honda Civic, Kia Besta, VW Polo etc
+
+               323         D        550/450      22”/18”       Par        Fiat Doblo, GM Vectra, Ford Fiesta etc
+
+               324         D         600           24”         Par        GM Meriva, Zafira, etc
+
+               325         D        650/350      26”/14”       Par        Honda City, Fit, Hyundai Elantra, i30, Santa Fé etc
+
+               326         D        650/400      26”/16”       Par        GM Cobalt, Kia Sportage, Toyota Corolla, Peugeot 206 etc
+
+               340         D        530/475      21”/19”       Par        Audi A3, S3, VW Bora, Golf IV, Gol, Parati, Saveiro III etc
+
+               362         D         550           22”         Par        Vans Fiat Ducato, Mercedez-Bens Sprinter etc
+
+               368         D        600/450      24”/18”       Par        Renault Megane, Ford Fusion, GM Cruze etc
+
+
+               DX15        D         380           15”         Par        Fiat 147, Oggi, Fiorino, GM Opala, Veraneio, Gurgel
+
+               DX16        D         400           16”         Par        Ford Corcel, Del Rey, Pampa, GM Chevette, VW Gol etc
+
+               DX18        D         450           18”         Par        GM Corsa, Ipanema, Kadett, Monza, VW Brasilia etc
+
+DX             DX19        D         475           19”         Par        GM Vectra, Calibra, Mitsubishi Pajero
+
+               DX20        D         500           20”         Par        GM Blazer, S10, VW Gol, Parati, Saveiro II, Santana
+
+               DX21        D        530/475      21”/19”       Par        Audi A3, S3, VW Bora, Golf IV, Parati, Saveiro III, Polo etc
+
+               DX23        D        550/450      22”/18”       Par        Fiat Palio, Siena, Strada antigo, GM Montana etc
+
+
+               H614        D         350           14”        Peça        Fiat 500, Nissan Kicks, Suzuki S-Cross, Toyota Corolla
+
+               H616        D         400           16”        Peça        Ford EcoSport II, Hyundai Creta, Elantra, HB20 etc
+
+               H618        D         450           18”        Peça        Fiat Toro, GM Quinox, Jeep Compass, Kia Sorento
+
+
+
+HÍBRIDA
+               H620        D         500           20”        Peça        Jeep Grand Cherokke, Renegade, Toyota Camry
+
+               H622        D         550           22”        Peça        Ford EcoSport II, Jeep Grand Cherokee, Renegade, Hillux etc
+
+               H624        D         600           24”        Peça        Fiat 500, Toro, GM Equinox, Hyundai HB20, Jeep Compass etc
+
+               H626        D         650           26”        Peça        Honda Civic, Hyundai Creta/Elantra, Nissan Kicks etc
+
+               H628        D         700           28”        Peça        Kia Cerato, Nissan Sentra, Toyota Corolla
+
+
+               097       D/T         500           20”        Peça        Agrale, MBB Serie L, Caminhão VW
+
+               100         D         600           24”        Peça        Scania Serie P, Serie T/R
+
+
+
+
+PESADA
+               162         D         650           26”        Peça        Iveco Eurocargo, Volvo FH
+
+               164         D         650           26”        Peça        Caminhões MBB e Volvo NH
+
+               168         D         700           28”        Peça        Scania Série 4
+
+               171         D         650           26”        Peça        Ford Cargo
+
+               172         D         600           24”        Peça        MBB Série L, Caminhão VW Worker
+
+                                                                                                                                         38
+

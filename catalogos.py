@@ -184,3 +184,30 @@ def ler_conversoes(conteudo):
             if tecfil not in referencias[wega]:
                 referencias[wega].append(tecfil)
     return {wega: " / ".join(codigos) for wega, codigos in referencias.items()}
+
+
+_ARQUIVOS_POR_MODULO = {"revisao": "catalogo.csv", "cambio": "cambio.csv", "palhetas": "palhetas.csv"}
+
+
+def consultar_csv(modulo, pasta, ano_atual, normalizar=normalizar_catalogo):
+    """Adaptador do catálogo consultável para as exportações dos catálogos PDF."""
+    nome = _ARQUIVOS_POR_MODULO[modulo]
+    caminho = localizar_csv(nome, pasta)
+    if caminho is None:
+        raise ValueError(f"Arquivo {nome} não encontrado.")
+    try:
+        motores = localizar_csv("cilindradas.csv", pasta) if modulo == "revisao" else None
+        complemento = motores.read_bytes() if motores else b""
+        return normalizar(caminho.read_bytes(), nome, ano_atual, complemento)
+    except (ValueError, OSError, pd.errors.ParserError) as exc:
+        raise ValueError(f"Não foi possível carregar {nome}: {exc}") from exc
+
+
+def consultar_conversoes_csv(pasta, ler=ler_conversoes):
+    caminho = localizar_csv("conversao.csv", pasta)
+    if caminho is None:
+        raise ValueError("Arquivo de conversões não encontrado. As referências Wega continuam disponíveis.")
+    try:
+        return ler(caminho.read_bytes())
+    except (ValueError, OSError) as exc:
+        raise ValueError(f"Não foi possível carregar as conversões Tecfil: {exc}") from exc

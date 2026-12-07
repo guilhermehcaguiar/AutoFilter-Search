@@ -1,21 +1,44 @@
 # 🔧 Sistema de Filtros Automotivos
 
-Sistema de consulta de filtros automotivos desenvolvido para uso interno em oficina mecânica. Desenvolvido com Python e Streamlit, roda localmente no notebook do balcão sem necessidade de internet.
+Sistema de consulta de filtros e palhetas automotivas para uso interno em oficina mecânica e loja de autopeças. Desenvolvido com Python e Streamlit, roda localmente no notebook do balcão. As consultas funcionam **sem internet**: os catálogos digitais dos fabricantes são sincronizados periodicamente para uma base local.
 
 ---
 
 ## 📋 Funcionalidades
 
 - **Menu Multi-Módulos**: Navegação centralizada entre diferentes catálogos de peças.
-- **Módulo Revisão Básica**: Busca rápida por códigos de **Filtros de Ar, Óleo, Combustível e Cabine**.
-- **Módulo Palhetas**: Busca de palhetas **Dianteiras (Condutor/Passageiro), Traseiras e Tipos de Encaixe**.
-- **Módulo Câmbio**: Consulta de filtros de transmissão **Filtros, Código da transmissão**.
-- **Função de conversão**: Informa as referências cruzadas dos filtros (Wega -- Tecfil).
-- **Busca Encadeada Inteligente**: O assistente filtra em 4 etapas lógicas: **Montadora → Modelo Base → Ano → Versão/Geração**.
-- **Tratamento de Dados**: 
-  - Converte anos de 2 dígitos automaticamente (ex: `95` → `1995`).
-  - Identifica modelos sem "ano de fim" como fabricados até ao ano atual.
-  - Oculta o menu padrão do Streamlit para manter o visual limpo
+- **Módulo Revisão Básica**: Filtros de **Ar, Óleo, Combustível e Cabine** — Wega como fonte principal, com a referência cruzada Tecfil.
+- **Módulo Câmbio**: Filtros de transmissão automática Wega, código da transmissão e referência Tecfil quando confirmada.
+- **Módulo Palhetas**: Opções **Dyna** (fonte principal) e **Bosch** (complementar) lado a lado, por posição (motorista, passageiro, traseira, kits), com medida, linha, encaixe, adaptador e observações.
+- **Busca Encadeada**: **Montadora → Modelo → Ano → (Cilindrada) → Versão/Geração**.
+- **Origem dos dados**: cada resultado informa a fonte e a data da última verificação.
+- **Atualização dos catálogos**: sincronização automática conforme o intervalo configurado, ou manual pela tela inicial.
+- **Tratamento de Dados**:
+  - Converte anos de 2 dígitos automaticamente (ex: `95` → `1995`); anos truncados ou invertidos não são presumidos.
+  - Identifica aplicações sem "ano de fim" como vigentes até o ano atual.
+  - Oculta o menu padrão do Streamlit para manter o visual limpo.
+
+---
+
+## 🌐 Fontes de dados
+
+| Categoria | Fonte principal | Fonte complementar |
+|---|---|---|
+| Filtros de revisão | Wega (catálogo online) | Tecfil (catálogo online) |
+| Filtros de câmbio | Wega (catálogo online) | Tecfil (catálogo online) |
+| Palhetas | Dyna (catálogo PDF oficial 2025 + site) | Bosch (localizador oficial, mercado Brasil) |
+
+Fluxo: **catálogos digitais → adaptadores → área temporária → validação → base local (SQLite) → consulta**. A interface nunca consulta os sites dos fabricantes; se a base local não existir, usa os CSVs extraídos dos PDFs (`data/*.csv`), que continuam preservados como base histórica e contingência.
+
+Regras de qualidade:
+
+- Uma equivalência Wega × Tecfil só aparece quando declarada pelo catálogo Wega ou pelo catálogo Tecfil. A interface diferencia **equivalência confirmada**, **sem equivalência confirmada** e **ainda não verificada**.
+- Dyna e Bosch são exibidas lado a lado e nunca tratadas como equivalentes, mesmo com medidas iguais.
+- Registros que deixam de aparecer numa fonte não são apagados: recebem a data de ausência e continuam consultáveis.
+- Aplicações antigas sem correspondência nos catálogos atuais continuam disponíveis, marcadas como “base histórica”. Linhas com erro comprovado de extração (por exemplo, modelos Porsche listados sob Renault) ficam preservadas na base, mas ocultas na consulta e registradas como divergência.
+- O código da transmissão (ex.: `01M / AG4`) não existe no catálogo online da Wega; vem do PDF Wega de câmbio 2023–2024 quando o filtro e o modelo coincidem, e a origem é indicada.
+
+Detalhes técnicos de cada integração: [docs/integracoes](docs/integracoes/README.md). Comparação entre a base antiga e a nova: [docs/relatorio-migracao.md](docs/relatorio-migracao.md).
 
 ---
 
@@ -23,19 +46,37 @@ Sistema de consulta de filtros automotivos desenvolvido para uso interno em ofic
 
 ```
 AutoFilter-Search/
-│
-├── app.py              # Código fonte principal do sistema
-│
+├── app.py                  # Interface Streamlit
+├── estilo.py               # Sistema visual: paleta, tipografia e componentes (claro e escuro)
+├── painel.py               # Painel de atualização dos catálogos
+├── tela_palhetas.py        # Cartões de palhetas Dyna/Bosch, Tecfil e linha de fonte
+├── base_local.py           # Acesso somente leitura à base local, com cache
+├── catalogo_consulta.py    # Origem dos dados para a interface (base local ou CSV)
+├── .streamlit/config.toml  # Tema claro/escuro e fonte Hanken Grotesk
+├── catalogos.py            # Leitura e normalização dos CSVs (base histórica)
+├── integracoes/
+│   ├── http.py             # Cliente HTTP único: limite por site, timeout, retentativas, backoff
+│   ├── banco.py            # SQLite: staging, promoção atômica, backups, histórico
+│   ├── sincronizacao.py    # Motor: execução por fonte, checkpoint e retomada
+│   ├── sincronizar.py      # Linha de comando
+│   ├── wega.py / tecfil.py / dyna.py / dyna_pdf.py / bosch.py   # Adaptadores
+│   ├── historico.py        # Migração dos CSVs e detecção de divergências
+│   ├── consulta.py         # Monta os dados da interface a partir da base local
+│   ├── normalizacao.py     # Códigos, períodos, montadoras e modelos
+│   └── relatorio.py        # Relatório de comparação base antiga × nova
 ├── data/
-│   ├── cambio.csv      # Base de dados de transmissão (Câmbio)
-|   ├── catalogo.csv    # Base de dados dos filtros (Revisão)
-|   ├── conversao       # Base de dados para conversão de referências entre wega e tecfil
-│   ├── palhetas.csv    # Base de dados de limpadores (Palhetas)
-│
-├── .gitignore          # Arquivos ignorados pelo Git 
-├── requirements.txt    # Bibliotecas dependentes do projeto
-├── INICIAR.bat         # Script inteligente de inicialização para Windows
-└── README.md           # Este arquivo
+│   ├── catalogo.csv, cambio.csv, palhetas.csv, conversao.csv, cilindradas.csv   # Base histórica
+│   ├── aliases_montadoras.csv   # Nomes equivalentes de montadoras entre fontes (revisável)
+│   ├── aliases_modelos.csv      # Grafias erradas de modelos entre catálogos de palhetas (revisável)
+│   ├── sincronizacao.toml       # Frequência e limites por fonte
+│   ├── catalogo.sqlite          # Base local sincronizada (gerada; fora do Git)
+│   ├── backups/                 # Backups automáticos antes de cada atualização (gerados)
+│   └── logs/                    # Logs das sincronizações (gerados)
+├── docs/                   # Auditoria, integrações, relatório de migração e correções
+├── tests/                  # Testes automatizados (fixtures com trechos reais dos catálogos)
+├── requirements.txt
+├── INICIAR.bat / INICIAR.sh
+└── README.md
 ```
 
 ---
@@ -131,11 +172,62 @@ Na revisão, `data/cilindradas.csv` complementa 1.776 registros com cilindradas 
 
 ---
 
+## 🔄 Sincronização dos catálogos
+
+Com o ambiente ativado e internet disponível:
+
+```bash
+python -m integracoes.sincronizar --migrar-historico   # uma vez: importa os CSVs para a base local
+python -m integracoes.sincronizar --todas              # atualização incremental de todas as fontes
+python -m integracoes.sincronizar --fonte bosch        # uma fonte
+python -m integracoes.sincronizar --todas --modo completa
+python -m integracoes.sincronizar --vencidas           # só as fontes com intervalo vencido
+python -m integracoes.sincronizar --status
+python -m integracoes.sincronizar --cancelar wega          # cancela a execução em andamento ou pendente (não é retomada)
+python -m integracoes.relatorio                        # atualiza docs/relatorio-migracao.md
+```
+
+Pela interface: tela inicial → **⚙️ Atualização dos catálogos** mostra cada fonte, a última atualização e a situação, e permite atualizar uma fonte ou todas em segundo plano. Com `automatica = true` em `data/sincronizacao.toml`, as fontes com intervalo vencido são atualizadas ao abrir o sistema.
+
+Como funciona:
+
+- **Incremental**: a lista de veículos é comparada a cada execução; veículos novos são sempre coletados e os já conhecidos são revisados em lotes rotativos (`lote_renovacao`), de modo que a base inteira é revista ao longo de algumas semanas. A primeira sincronização da Wega leva cerca de 2 horas (uma página por veículo, a 1 requisição por segundo). O detalhe de produto da Wega (especificações e códigos OEM) demora cerca de 9 s por código no servidor, por isso é coletado em lotes de `max_produtos_por_execucao` a cada atualização; a equivalência Tecfil exibida não depende dele, pois vem também da própria Tecfil.
+- **Escopo de linha leve**: `categorias` em cada fonte limita a coleta aos veículos atendidos (Wega: Passeio, SUVs / Pick-Ups / Jipes e Utilitários / VUCs; Dyna e Bosch: automóveis). Caminhões, ônibus, máquinas e motos ficam fora; registros já importados dessas categorias são marcados como ausentes, nunca apagados.
+- **Retomada**: uma sincronização interrompida continua do último ponto salvo na próxima execução.
+- **Validação**: os dados ficam numa área temporária e só são publicados se passarem nas validações. Uma queda brusca de volume (abaixo de `minimo_relativo`) rejeita a importação e mantém os dados anteriores.
+- **Isolamento**: a falha de uma fonte não afeta as demais nem os dados já publicados.
+- **Backup e reversão**: antes de cada publicação é feito um backup em `data/backups/` (os 10 mais recentes). Para reverter: `python -m integracoes.sincronizar --restaurar data/backups/<arquivo>.sqlite`.
+- **Histórico**: cada execução fica registrada (tabela `execucoes`), com contagens de novos, alterados, inalterados e ausentes, avisos e erros; os logs ficam em `data/logs/`.
+- O catálogo PDF da Dyna é lido com `pdftotext` (pacote **poppler-utils**; no Windows, instale o Poppler e coloque `pdftotext` no PATH). Sem ele, a atualização automática pula essa fonte e mantém as palhetas Dyna da base atual; as demais fontes continuam sendo atualizadas.
+- **Referências, sem medidas de filtro**: a oficina usa só as referências, então as medidas dos filtros (altura, rosca) não são coletadas (`especificacoes = false`). As medidas das palhetas (mm/pol.) continuam.
+- **Palhetas Dyna**: o catálogo PDF 2025 é a referência. Para modelos que ele cobre, o site da Dyna só complementa com códigos que o PDF também indica.
+
+### Levar a base para outra máquina (ex.: notebook Windows da oficina)
+
+A base `data/catalogo.sqlite` não vai para o Git. Na máquina que sincroniza:
+
+```bash
+python -m integracoes.sincronizar --exportar catalogo-para-notebook.sqlite
+```
+
+Copie o arquivo para a pasta do sistema no notebook e, com o sistema fechado, rode no Prompt de Comando, dentro da pasta:
+
+```bat
+.venv\Scripts\python.exe -m integracoes.sincronizar --restaurar catalogo-para-notebook.sqlite
+```
+
+A importação confere se o arquivo é uma base do catálogo íntegra antes de substituir a atual (que vira um backup em `data/backups/`). Depois disso, o notebook pode continuar se atualizando sozinho pela internet (Wega, Tecfil, Dyna site e Bosch); o PDF da Dyna só é relido onde houver `pdftotext`.
+
+O sincronizador se identifica como `AutoFilter-Search-sync/1.0` e respeita um limite de requisições por site. Não usa login, não contorna CAPTCHA nem bloqueios e não usa a busca por placa da Tecfil.
+
+---
+
 ## 🛠️ Tecnologias
 
 - [Python 3](https://www.python.org/)
 - [Streamlit](https://streamlit.io/)
 - [Pandas](https://pandas.pydata.org/)
+- [Requests](https://requests.readthedocs.io/) (sincronização) e SQLite (biblioteca padrão do Python)
 
 ## Verificação
 
@@ -146,7 +238,7 @@ python -m unittest discover -s tests -v
 python -m pip check
 ```
 
-Os testes cobrem leitura dos catálogos, datas, conversões e os fluxos de consulta, troca de seleção, limpeza e resultados alternativos dos módulos Streamlit.
+Os testes cobrem leitura dos catálogos, datas, conversões e os fluxos de consulta, troca de seleção, limpeza e resultados alternativos dos módulos Streamlit, além da camada de integração: interpretação de respostas reais de cada fabricante (`tests/fixtures`), retentativas e limite de requisições, promoção idempotente, rejeição de importações suspeitas, marcação de ausências sem exclusão, retomada após falha, migração da base histórica e a exibição de palhetas Dyna e Bosch para o mesmo veículo. Nenhum teste acessa a internet.
 
 ---
 

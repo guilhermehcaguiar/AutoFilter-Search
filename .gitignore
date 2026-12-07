@@ -18,3 +18,9 @@ env/
 # Criado pelo Windows Explorer e pelo macOS Finder
 Thumbs.db
 .DS_Store
+
+# Base local sincronizada, backups e logs (gerados pela sincronização)
+data/catalogo.sqlite
+data/catalogo.sqlite-*
+data/backups/
+data/logs/

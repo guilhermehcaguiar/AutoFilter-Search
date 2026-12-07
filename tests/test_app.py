@@ -1,7 +1,12 @@
+import os
 import shutil
 import tempfile
 import unittest
 from pathlib import Path
+
+# Estes testes cobrem o modo original (CSVs dos PDFs): sem base local e sem sincronização.
+os.environ["AUTOFILTER_BANCO"] = str(Path(tempfile.gettempdir()) / "autofilter-inexistente" / "base.sqlite")
+os.environ["AUTOFILTER_SEM_SYNC"] = "1"
 
 from streamlit.testing.v1 import AppTest
 
@@ -38,7 +43,7 @@ class AppTestCase(unittest.TestCase):
                 self.assertEqual(at.session_state["step"], 1)
                 self.assertFalse(at.get("html"))
                 at.button("voltar_cons").click().run()
-                self.assertEqual(len(at.button), 3)
+                self.assertEqual([b.key for b in at.button][:3], ["btn_rev", "btn_palh", "btn_cam"])
 
     def test_mudar_ano_modelo_e_montadora_limpa_dependentes(self):
         at = self.selecionar_primeira_aplicacao(self.abrir("btn_rev"))
@@ -125,6 +130,8 @@ class AppTestCase(unittest.TestCase):
         versao = at.selectbox("sel_versao")
         versao.select(versao.options[1]).run()
         self.assertTrue(at.get("html"))
+        self.assertTrue(any(c.value == "Resultado sem filtro de ano: confira o ano do veículo"
+                            for c in at.caption))
         self.assertFalse(at.exception)
 
     def test_audi_a3_2010_mostra_cilindrada_na_revisao(self):
@@ -137,7 +144,7 @@ class AppTestCase(unittest.TestCase):
         versao = at.selectbox("sel_versao")
         versao.select(versao.options[1]).run()
         self.assertFalse(at.exception)
-        self.assertEqual(len(at.get("html")), 2)
+        self.assertEqual(sum('class="result-grid"' in el.proto.body for el in at.get("html")), 2)
         self.assertTrue(any("Motor: 2.0 L" == c.value for c in at.caption))
 
     def test_cilindrada_separa_versoes_e_pecas_da_revisao(self):
@@ -186,3 +193,4 @@ class AppTestCase(unittest.TestCase):
             self.assertFalse(at.exception)
             self.assertTrue(at.error)
             self.assertIn("Colunas ausentes", at.error[0].value)
+            self.assertIn("Use Atualizar todas no menu inicial.", at.error[0].value)
